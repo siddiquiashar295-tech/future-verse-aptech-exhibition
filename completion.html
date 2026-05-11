@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Completion | FutureVerse Expo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="completion">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">FutureVerse Expo</div>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="index.html#rooms" class="nav-link" data-page="rooms">Rooms</a>
+        <a href="about.html" class="nav-link" data-page="about">About</a>
+        <a href="completion.html" class="nav-link" data-page="completion">Exit</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="page-section active">
+        <div class="panel completion-panel">
+          <div class="completion-shell">
+            <div class="completion-badge">Mission Complete</div>
+            <h2>You’ve Completed the FutureVerse Experience</h2>
+            <p>All rooms have been explored and every corner of the digital exhibition has been unlocked.</p>
+            <div class="completion-stats">
+              <div>
+                <span>Rooms Visited</span>
+                <strong class="completion-count">4 / 4</strong>
+              </div>
+              <div>
+                <span>Progress</span>
+                <strong class="completion-percent">100%</strong>
+              </div>
+            </div>
+            <div class="completion-actions">
+              <a href="index.html" class="btn-primary">Restart Journey</a>
+              <a href="index.html#rooms" class="btn-secondary">Revisit Rooms</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="assistant-widget" aria-label="AI assistant widget">
+      <div class="assistant-avatar">N</div>
+      <div class="assistant-copy">
+        <p class="assistant-status">Nova Active</p>
+        <p>You’ve completed the FutureVerse experience. Revisit rooms, replay the journey, or dive back into the hub.</p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

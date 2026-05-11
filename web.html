@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Development Room | FutureVerse Expo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="rooms">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">FutureVerse Expo</div>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="index.html#rooms" class="nav-link" data-page="rooms">Rooms</a>
+        <a href="about.html" class="nav-link" data-page="about">About</a>
+        <a href="completion.html" class="nav-link" data-page="completion">Exit</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="page-section active">
+        <div class="landing-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Web Development Room</div>
+            <h1>Build the future of <span class="highlight">digital experiences</span></h1>
+            <p>Enter a room filled with immersive browser showcases, animated interfaces, and futuristic web interactions.</p>
+            <div class="hero-actions">
+              <a href="index.html#rooms" class="btn-secondary">Back to Rooms</a>
+              <button class="btn-primary">Explore Projects</button>
+            </div>
+          </div>
+
+          <div class="hero-scene">
+            <div class="scene-grid"></div>
+            <div class="scene-core"></div>
+            <div class="scene-light"></div>
+            <div class="scene-ui scene-ui-1">
+              <span class="ui-chip">Code</span>
+              <p>Responsive portals</p>
+            </div>
+            <div class="scene-ui scene-ui-2">
+              <span class="ui-chip">UX</span>
+              <p>Fluid motion</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section active">
+        <div class="panel room-panel">
+          <div class="panel-top">
+            <button class="btn-back" onclick="location.href='index.html#rooms'">← Back to Rooms</button>
+            <div class="room-meta">
+              <span class="room-badge">Room Experience</span>
+              <h2>Web Development Showcase</h2>
+            </div>
+          </div>
+
+          <div class="room-layout">
+            <div class="room-copy">
+              <p class="eyebrow room-label">Projects</p>
+              <h3>Responsive web concepts and interactive portals.</h3>
+              <p>Each project illustrates an elevated web interface for an immersive digital exhibition experience.</p>
+              <div class="room-summary">
+                <div><strong>2</strong> Projects</div>
+                <div>Modern front-end experiences</div>
+              </div>
+            </div>
+
+            <div class="project-grid">
+              <article class="project-card">
+                <h4>Portal Interface</h4>
+                <p>A sleek gateway experience with layered navigation and glimmering motion.</p>
+                <button class="btn-secondary">View Project</button>
+              </article>
+              <article class="project-card">
+                <h4>Streamlined Dashboard</h4>
+                <p>A responsive control panel crafted for futuristic teams and digital operators.</p>
+                <button class="btn-secondary">View Project</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="assistant-widget" aria-label="AI assistant widget">
+      <div class="assistant-avatar">N</div>
+      <div class="assistant-copy">
+        <p class="assistant-status">Nova Active</p>
+        <p>Welcome to the Web Development Room. Explore projects and discover interactive interface design.</p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

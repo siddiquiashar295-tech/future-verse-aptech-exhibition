@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureVerse Expo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">FutureVerse Expo</div>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="index.html#rooms" class="nav-link" data-page="rooms">Rooms</a>
+        <a href="about.html" class="nav-link" data-page="about">About</a>
+        <a href="completion.html" class="nav-link" data-page="completion">Exit</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="page-section active">
+        <div class="landing-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Entry Portal</div>
+            <h1>Step Into The Future of <span class="highlight">Innovation</span></h1>
+            <p>Explore projects, ideas, and creativity in an interactive virtual exhibition experience.</p>
+            <div class="hero-actions">
+              <button id="enterBtn" class="btn-primary">Enter Exhibition</button>
+              <a href="index.html#rooms" class="btn-secondary">View Rooms</a>
+            </div>
+            <div class="hero-meta">
+              <div>
+                <span class="hero-stat">4 Rooms</span>
+                <p>Immersive sectors filled with cinematic experiences.</p>
+              </div>
+              <div>
+                <span class="hero-stat">Progress</span>
+                <p>Track your exploration in real time through the hub.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-scene">
+            <div class="scene-grid"></div>
+            <div class="scene-core"></div>
+            <div class="scene-light"></div>
+            <div class="scene-ui scene-ui-1">
+              <span class="ui-chip">Live</span>
+              <p>Keynote Stream</p>
+            </div>
+            <div class="scene-ui scene-ui-2">
+              <span class="ui-chip">Portal</span>
+              <p>Enter the hall</p>
+            </div>
+            <div class="scene-ui scene-ui-3">
+              <span class="ui-chip">AI</span>
+              <p>Nova Guide</p>
+            </div>
+            <div class="scene-ui scene-ui-4">
+              <span class="ui-chip">Labs</span>
+              <p>Innovation Flow</p>
+            </div>
+            <div class="scroll-indicator">
+              <div class="mouse"><span></span></div>
+              <span>Scroll to explore</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="rooms" class="page-section active">
+        <div class="panel hub-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Main Hub</p>
+              <h2>Welcome to the Exhibition Control Room</h2>
+              <p>Choose a portal to step into a themed room, track your progress, and unlock the full FutureVerse journey.</p>
+            </div>
+          </div>
+
+          <div class="room-grid">
+            <article class="room-card">
+              <div class="room-spark"></div>
+              <div class="room-top">
+                <span class="room-icon">W</span>
+                <h3>Web Development Room</h3>
+              </div>
+              <p>Step into futuristic front-end showcases and interactive browser experiences.</p>
+              <a href="web.html" class="room-link btn-secondary">Enter Room</a>
+            </article>
+
+            <article class="room-card">
+              <div class="room-spark"></div>
+              <div class="room-top">
+                <span class="room-icon">A</span>
+                <h3>Artificial Intelligence Room</h3>
+              </div>
+              <p>Explore intelligent systems, generative installations, and adaptive exhibits.</p>
+              <a href="ai.html" class="room-link btn-secondary">Enter Room</a>
+            </article>
+
+            <article class="room-card">
+              <div class="room-spark"></div>
+              <div class="room-top">
+                <span class="room-icon">D</span>
+                <h3>UI/UX Design Room</h3>
+              </div>
+              <p>Discover cinematic interfaces, motion-led design, and futuristic storytelling.</p>
+              <a href="design.html" class="room-link btn-secondary">Enter Room</a>
+            </article>
+
+            <article class="room-card">
+              <div class="room-spark"></div>
+              <div class="room-top">
+                <span class="room-icon">I</span>
+                <h3>Innovation Lab</h3>
+              </div>
+              <p>Dive into experimental concepts, prototypes, and visionary collaborations.</p>
+              <a href="innovation.html" class="room-link btn-secondary">Enter Room</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="assistant-widget" aria-label="AI assistant widget">
+      <div class="assistant-avatar">N</div>
+      <div class="assistant-copy">
+        <p class="assistant-status">Welcome</p>
+        <p>Nova is here to guide you through FutureVerse. Choose a room or ask for help anytime.</p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
